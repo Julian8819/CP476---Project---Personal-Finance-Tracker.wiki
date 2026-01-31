@@ -13,4 +13,4 @@ Finish Milestone 1
 Julian - Github creation, and project proposal
 Myre - Wireframe creation, User stories, Data planning
 
-Meeting time (2 hours)
+Meeting time (3 hours)

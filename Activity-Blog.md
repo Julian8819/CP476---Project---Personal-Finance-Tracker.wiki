@@ -1,9 +1,16 @@
 Welcome to the CP476---Project---Personal-Finance-Tracker Activity blog.
+Day One (Jan 24th)
+Discuss initial project ideas.
+Settle on Personal Finance Tracker.
+Figure out an outline of our project.
 
-Day One (Jan 30th)
+Meeting time (1 hour)
+
+Day Two (Jan 30th)
+Finish Milestone 1
 
 #Assigned Tasks
 Julian - Github creation, and project proposal
 Myre - Wireframe creation, User stories, Data planning
 
-Meeting time (5 hours)
+Meeting time (2 hours)

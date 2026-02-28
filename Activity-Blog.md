@@ -14,3 +14,11 @@ Julian - Github creation, and project proposal
 Myre - Wireframe creation, User stories, Data planning
 
 Meeting time (3 hours)
+
+Day Three-Six (Feb 17th to 19th)
+Implementing the frontend 
+Make ER diagram 
+
+#Assigned Tasks
+Julian - Backend implementation, Github, Database Design Package
+Myre - Frontend implementation, SQL tables 

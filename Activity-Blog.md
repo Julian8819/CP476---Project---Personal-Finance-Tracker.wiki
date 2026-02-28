@@ -28,6 +28,7 @@ Meeting time (8-10 hours)
 Day 7 (Feb 27th)
 Frontend implementation
 Backend implementation
+Finish Milestone 2
 
 #Assigned Tasks
 Julian - Backend implementation
